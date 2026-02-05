@@ -1,0 +1,13 @@
+Date,Product,Region,Units Sold,Revenue,Profit
+31-01-2024,Laptop,North,50,75000,15000
+29-02-2024,Phone,South,70,56000,12000
+31-03-2024,Tablet,East,30,24000,4000
+30-04-2024,Headphones,West,90,45000,9000
+31-05-2024,Smartwatch,North,60,48000,8000
+30-06-2024,Camera,South,45,40000,6000
+31-07-2024,Laptop,East,80,80000,16000
+31-08-2024,Phone,West,65,60000,10000
+30-09-2024,Tablet,North,55,50000,9000
+31-10-2024,Headphones,South,75,65000,12000
+30-11-2024,Smartwatch,East,40,30000,5000
+31-12-2024,Camera,West,85,70000,14000
